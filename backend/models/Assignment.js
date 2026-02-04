@@ -10,7 +10,7 @@ const AssignmentSchema = new mongoose.Schema(
   description: { 
     type: String, 
     default: '' 
-},
+}, 
   dueDate: { 
     type: Date, 
     required: true 
