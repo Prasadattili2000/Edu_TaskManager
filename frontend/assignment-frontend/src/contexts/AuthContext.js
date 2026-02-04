@@ -8,6 +8,7 @@ export const AuthProvider = ({ children }) => {
     const raw = localStorage.getItem('auth');
     return raw ? JSON.parse(raw) : null;
   });
+  
   const [loading, setLoading] = useState(false);
 
   useEffect(() => {
